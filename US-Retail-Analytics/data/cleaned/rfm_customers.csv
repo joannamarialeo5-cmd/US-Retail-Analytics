@@ -1,0 +1,794 @@
+Customer ID,Customer Name,frequency,monetary,recency,R,F,M,RFM_score,segment
+AA-10315,Alex Avila,5,5563.56,185,2,2,5,225,"At risk (valuable, gone quiet)"
+AA-10375,Allen Armold,9,1056.39,20,5,5,2,552,Regular
+AA-10480,Andrew Allen,4,1790.51,260,1,1,3,113,Lapsed
+AA-10645,Anna Andreadi,6,5086.93,56,3,3,5,335,Regular
+AB-10015,Aaron Bergman,3,886.16,416,1,1,1,111,Lapsed
+AB-10060,Adam Bellavance,8,7755.62,55,3,4,5,345,Loyal / High value
+AB-10105,Adrian Barton,10,14473.57,42,4,5,5,455,Champions
+AB-10150,Aimee Bixby,5,966.71,42,4,2,2,422,"Recent, low frequency"
+AB-10165,Alan Barnes,8,1113.84,26,5,4,2,542,Regular
+AB-10255,Alejandro Ballentine,9,914.53,167,2,5,1,251,"At risk (valuable, gone quiet)"
+AB-10600,Ann Blume,4,1515.86,51,4,1,2,412,"Recent, low frequency"
+AC-10420,Alyssa Crouse,3,925.8,233,1,1,1,111,Lapsed
+AC-10450,Amy Cox,7,5527.85,12,5,3,5,535,Regular
+AC-10615,Ann Chong,5,2537.69,7,5,2,3,523,"Recent, low frequency"
+AC-10660,Anna Chung,5,657.32,283,1,2,1,121,Lapsed
+AD-10180,Alan Dominguez,8,6106.88,30,4,4,5,445,Champions
+AF-10870,Art Ferguson,7,2052.91,42,4,3,3,433,Regular
+AF-10885,Art Foster,4,861.56,416,1,1,1,111,Lapsed
+AG-10270,Alejandro Grove,5,2582.9,279,1,2,3,123,Lapsed
+AG-10300,Aleksandra Gannaway,4,367.55,119,2,1,1,211,Lapsed
+AG-10330,Alex Grayson,5,660.97,9,5,2,1,521,"Recent, low frequency"
+AG-10390,Allen Goldenen,5,200.94,115,2,2,1,221,Lapsed
+AG-10495,Andrew Gjertsen,8,2356.86,79,3,4,3,343,Regular
+AG-10525,Andy Gerbode,4,1455.04,846,1,1,2,112,Lapsed
+AG-10675,Anna Gayman,7,3489.04,98,3,3,4,334,Regular
+AG-10765,Anthony Garverick,4,170.58,78,3,1,1,311,Regular
+AG-10900,Arthur Gainer,10,4510.8,97,3,5,5,355,Loyal / High value
+AH-10030,Aaron Hawkins,7,1744.7,13,5,3,3,533,Regular
+AH-10075,Adam Hart,10,3250.34,35,4,5,4,454,Champions
+AH-10120,Adrian Hane,7,1735.51,61,3,3,2,332,Regular
+AH-10195,Alan Haines,4,1587.45,56,3,1,2,312,Regular
+AH-10210,Alan Hwang,9,4805.34,7,5,5,5,555,Champions
+AH-10465,Amy Hunt,5,2495.39,231,1,2,3,123,Lapsed
+AH-10585,Angele Hood,4,738.5,22,5,1,1,511,"Recent, low frequency"
+AH-10690,Anna Häberlin,12,7888.29,411,1,5,5,155,Loyal / High value
+AI-10855,Arianne Irving,10,4375.79,14,5,5,5,555,Champions
+AJ-10780,Anthony Jacobs,7,4867.34,76,3,3,5,335,Regular
+AJ-10795,Anthony Johnson,7,4501.39,167,2,3,5,235,"At risk (valuable, gone quiet)"
+AJ-10945,Ashley Jarboe,7,1839.24,86,3,3,3,333,Regular
+AJ-10960,Astrea Jones,3,629.25,75,3,1,1,311,Regular
+AM-10360,Alice McCarthy,5,814.01,29,4,2,1,421,"Recent, low frequency"
+AM-10705,Anne McFarland,8,5664.02,163,2,4,5,245,Loyal / High value
+AO-10810,Anthony O'Donnell,1,161.28,502,1,1,1,111,Lapsed
+AP-10720,Anne Pryor,8,1638.55,42,4,4,2,442,Regular
+AP-10915,Arthur Prichep,10,3323.56,99,3,5,4,354,Loyal / High value
+AR-10345,Alex Russell,4,1055.69,112,2,1,2,212,Lapsed
+AR-10405,Allen Rosenblatt,5,2236.13,126,2,2,3,223,Lapsed
+AR-10510,Andrew Roberts,5,264.86,15,5,2,1,521,"Recent, low frequency"
+AR-10540,Andy Reiter,6,6608.45,7,5,3,5,535,Regular
+AR-10570,Anemone Ratner,1,88.15,535,1,1,1,111,Lapsed
+AR-10825,Anthony Rawles,8,4523.34,59,3,4,5,345,Loyal / High value
+AS-10045,Aaron Smayling,7,3050.69,89,3,3,4,334,Regular
+AS-10090,Adam Shillingsburg,9,3255.31,29,4,5,4,454,Champions
+AS-10135,Adrian Shami,2,58.82,42,4,1,1,411,"Recent, low frequency"
+AS-10225,Alan Schoenberger,5,4260.78,23,5,2,4,524,"Recent, low frequency"
+AS-10240,Alan Shonely,7,584.61,193,2,3,1,231,Lapsed
+AS-10285,Alejandro Savely,6,3214.24,20,5,3,4,534,Regular
+AS-10630,Ann Steele,7,833.4,93,3,3,1,331,Regular
+AT-10435,Alyssa Tate,6,1171.81,22,5,3,2,532,Regular
+AT-10735,Annie Thurman,10,3831.86,14,5,5,4,554,Champions
+AW-10840,Anthony Witt,4,649.38,21,5,1,1,511,"Recent, low frequency"
+AW-10930,Arthur Wiediger,7,2852.97,47,4,3,4,434,Regular
+AY-10555,Andy Yotov,4,497.01,15,5,1,1,511,"Recent, low frequency"
+AZ-10750,Annie Zypern,6,1622.02,161,2,3,2,232,Lapsed
+BB-10990,Barry Blumstein,5,744.34,106,2,2,1,221,Lapsed
+BB-11545,Brenda Bowman,9,6765.73,29,4,5,5,455,Champions
+BC-11125,Becky Castell,9,2933.68,203,2,5,4,254,Loyal / High value
+BD-11320,Bill Donatelli,12,5718.52,34,4,5,5,455,Champions
+BD-11500,Bradley Drucker,6,4411.24,36,4,3,5,435,Regular
+BD-11560,Brendan Dodson,2,320.54,279,1,1,1,111,Lapsed
+BD-11605,Brian Dahlen,7,3288.47,98,3,3,4,334,Regular
+BD-11620,Brian DeCherney,6,1538.11,70,3,3,2,332,Regular
+BD-11635,Brian Derr,3,582.65,10,5,1,1,511,"Recent, low frequency"
+BD-11725,Bruce Degenhardt,6,1526.5,94,3,3,2,332,Regular
+BD-11770,Bryan Davis,6,658.47,328,1,3,1,131,Lapsed
+BE-11335,Bill Eplett,5,4204.68,120,2,2,4,224,"At risk (valuable, gone quiet)"
+BE-11410,Bobby Elias,5,2261.44,99,3,2,3,323,Regular
+BE-11455,Brad Eason,6,1727.65,255,1,3,2,132,Lapsed
+BF-10975,Barbara Fisher,7,599.8,92,3,3,1,331,Regular
+BF-11005,Barry Franz,4,1333.88,40,4,1,2,412,"Recent, low frequency"
+BF-11020,Barry Französisch,8,2888.51,75,3,4,4,344,Loyal / High value
+BF-11080,Bart Folk,3,272.95,26,5,1,1,511,"Recent, low frequency"
+BF-11170,Ben Ferrer,11,5907.97,17,5,5,5,555,Champions
+BF-11215,Benjamin Farhat,4,1585.16,66,3,1,2,312,Regular
+BF-11275,Beth Fritzler,3,791.99,58,3,1,1,311,Regular
+BG-11035,Barry Gonzalez,8,2798.95,29,4,4,4,444,Champions
+BG-11695,Brooke Gillingham,6,1874.17,37,4,3,3,433,Regular
+BG-11740,Bruce Geld,6,1006.36,58,3,3,2,332,Regular
+BH-11710,Brosina Hoffman,8,6255.35,24,5,4,5,545,Champions
+BK-11260,Berenike Kampe,6,659.14,78,3,3,1,331,Regular
+BM-11140,Becky Martin,4,11789.63,308,1,1,5,115,"At risk (valuable, gone quiet)"
+BM-11575,Brendan Murry,6,808.16,101,3,3,1,331,Regular
+BM-11650,Brian Moss,11,7294.18,34,4,5,5,455,Champions
+BM-11785,Bryan Mills,10,1338.84,219,2,5,2,252,"At risk (valuable, gone quiet)"
+BN-11470,Brad Norvell,4,265.3,25,5,1,1,511,"Recent, low frequency"
+BN-11515,Bradley Nguyen,5,1459.34,10,5,2,2,522,"Recent, low frequency"
+BO-11350,Bill Overfelt,5,2682.73,138,2,2,3,223,Lapsed
+BO-11425,Bobby Odegard,2,130.83,76,3,1,1,311,Regular
+BP-11050,Barry Pond,5,983.42,84,3,2,2,322,Regular
+BP-11095,Bart Pistole,12,2442.04,18,5,5,3,553,Regular
+BP-11155,Becky Pak,6,1697.86,90,3,3,2,332,Regular
+BP-11185,Ben Peterman,9,3675.86,2,5,5,4,554,Champions
+BP-11230,Benjamin Patterson,5,1181.49,40,4,2,2,422,"Recent, low frequency"
+BP-11290,Beth Paige,7,2475.16,13,5,3,3,533,Regular
+BS-11365,Bill Shonely,5,10501.65,559,1,2,5,125,"At risk (valuable, gone quiet)"
+BS-11380,Bill Stewart,5,3887.83,29,4,2,4,424,"Recent, low frequency"
+BS-11590,Brendan Sweed,6,2454.93,36,4,3,3,433,Regular
+BS-11665,Brian Stugart,3,3288.11,583,1,1,4,114,"At risk (valuable, gone quiet)"
+BS-11755,Bruce Stewart,7,2562.38,2,5,3,3,533,Regular
+BS-11800,Bryan Spruell,2,949.43,266,1,1,1,111,Lapsed
+BT-11305,Beth Thompson,5,2567.66,337,1,2,3,123,Lapsed
+BT-11395,Bill Tyler,6,2186.61,303,1,3,3,133,Lapsed
+BT-11440,Bobby Trafton,4,603.88,561,1,1,1,111,Lapsed
+BT-11485,Brad Thomas,2,415.2,660,1,1,1,111,Lapsed
+BT-11530,Bradley Talbott,5,2684.49,92,3,2,3,323,Regular
+BT-11680,Brian Thompson,7,3196.75,21,5,3,4,534,Regular
+BV-11245,Benjamin Venier,5,1523.27,335,1,2,2,122,Lapsed
+BW-11065,Barry Weirich,3,385.52,213,2,1,1,211,Lapsed
+BW-11110,Bart Watters,8,4750.36,122,2,4,5,245,Loyal / High value
+BW-11200,Ben Wallace,6,1738.41,204,2,3,2,232,Lapsed
+CA-11965,Carol Adams,6,3789.72,97,3,3,4,334,Regular
+CA-12055,Cathy Armstrong,5,1679.72,402,1,2,2,122,Lapsed
+CA-12265,Christina Anderson,9,2648.29,57,3,5,3,353,Regular
+CA-12310,Christine Abelman,4,1421.95,14,5,1,2,512,"Recent, low frequency"
+CA-12775,Cynthia Arntzen,7,3041.57,121,2,3,4,234,"At risk (valuable, gone quiet)"
+CB-12025,Cassandra Brandow,10,6076.14,48,4,5,5,455,Champions
+CB-12415,Christy Brittain,8,1949.2,27,4,4,3,443,Regular
+CB-12535,Claudia Bergmann,8,4246.46,198,2,4,4,244,Loyal / High value
+CC-12100,Chad Cunningham,6,1770.94,458,1,3,3,133,Lapsed
+CC-12145,Charles Crestani,7,2471.65,107,2,3,3,233,Lapsed
+CC-12220,Chris Cortes,12,3913.42,21,5,5,4,554,Champions
+CC-12370,Christopher Conant,5,12129.07,44,4,2,5,425,"Recent, low frequency"
+CC-12430,Chuck Clark,10,2870.05,1,5,5,4,554,Champions
+CC-12475,Cindy Chapman,9,1659.44,40,4,5,2,452,Regular
+CC-12550,Clay Cheatham,3,113.83,28,4,1,1,411,"Recent, low frequency"
+CC-12610,Corey Catlett,7,2540.63,35,4,3,3,433,Regular
+CC-12670,Craig Carreira,7,2269.7,30,4,3,3,433,Regular
+CC-12685,Craig Carroll,4,2854.12,800,1,1,4,114,"At risk (valuable, gone quiet)"
+CD-11920,Carlos Daly,5,2033.97,41,4,2,3,423,"Recent, low frequency"
+CD-11980,Carol Darley,3,639.77,55,3,1,1,311,Regular
+CD-12280,Christina DeMoss,2,1205.58,43,4,1,2,412,"Recent, low frequency"
+CD-12790,Cynthia Delaney,5,1860.73,400,1,2,3,123,Lapsed
+CG-12040,Catherine Glotzbach,6,904.47,50,4,3,1,431,Regular
+CG-12520,Claire Gute,3,1148.78,339,1,1,2,112,Lapsed
+CH-12070,Cathy Hwang,3,1537.24,692,1,1,2,112,Lapsed
+CJ-11875,Carl Jackson,1,16.52,366,1,1,1,111,Lapsed
+CJ-12010,Caroline Jumper,8,11164.97,190,2,4,5,245,Loyal / High value
+CK-12205,Chloris Kastensmidt,13,3154.86,40,4,5,4,454,Champions
+CK-12325,Christine Kargatis,5,2945.32,121,2,2,4,224,"At risk (valuable, gone quiet)"
+CK-12595,Clytie Kelty,11,2372.75,44,4,5,3,453,Regular
+CK-12760,Cyma Kinney,9,1582.11,83,3,5,2,352,Regular
+CL-11890,Carl Ludwig,4,1262.01,107,2,1,2,212,Lapsed
+CL-12565,Clay Ludtke,12,10880.55,285,1,5,5,155,Loyal / High value
+CL-12700,Craig Leslie,5,2353.59,106,2,2,3,223,Lapsed
+CM-11815,Candace McMahon,6,1673.89,132,2,3,2,232,Lapsed
+CM-11935,Carlos Meador,2,565.39,709,1,1,1,111,Lapsed
+CM-12115,Chad McGuire,4,1661.61,9,5,1,2,512,"Recent, low frequency"
+CM-12160,Charles McCrossin,6,2533.31,27,4,3,3,433,Regular
+CM-12190,Charlotte Melton,6,1475.14,9,5,3,2,532,Regular
+CM-12235,Chris McAfee,5,2305.71,386,1,2,3,123,Lapsed
+CM-12385,Christopher Martinez,4,8954.02,38,4,1,5,415,"Recent, low frequency"
+CM-12445,Chuck Magee,3,287.99,437,1,1,1,111,Lapsed
+CM-12655,Corinna Mitchell,6,6339.56,28,4,3,5,435,Regular
+CM-12715,Craig Molinari,4,3984.45,1036,1,1,4,114,"At risk (valuable, gone quiet)"
+CP-12085,Cathy Prescott,8,5402.25,83,3,4,5,345,Loyal / High value
+CP-12340,Christine Phan,8,5888.28,161,2,4,5,245,Loyal / High value
+CR-12580,Clay Rozendal,4,2148.85,58,3,1,3,313,Regular
+CR-12625,Corey Roper,3,475.9,471,1,1,1,111,Lapsed
+CR-12730,Craig Reiter,4,1600.55,79,3,1,2,312,Regular
+CR-12820,Cyra Reiten,3,1397.87,86,3,1,2,312,Regular
+CS-11845,Cari Sayre,5,1278.95,92,3,2,2,322,Regular
+CS-11860,Cari Schnelling,6,537.63,163,2,3,1,231,Lapsed
+CS-11950,Carlos Soltero,11,3036.55,26,5,5,4,554,Champions
+CS-12130,Chad Sievert,4,884.64,490,1,1,1,111,Lapsed
+CS-12175,Charles Sheldon,5,844.46,233,1,2,1,121,Lapsed
+CS-12250,Chris Selesnick,12,2754.22,27,4,5,4,454,Champions
+CS-12355,Christine Sundaresam,11,3202.16,7,5,5,4,554,Champions
+CS-12400,Christopher Schild,9,3651.86,3,5,5,4,554,Champions
+CS-12460,Chuck Sachs,2,550.64,28,4,1,1,411,"Recent, low frequency"
+CS-12490,Cindy Schnelling,4,1077.23,425,1,1,2,112,Lapsed
+CS-12505,Cindy Stewart,6,5690.05,59,3,3,5,335,Regular
+CT-11995,Carol Triggs,8,3241.9,97,3,4,4,344,Loyal / High value
+CV-12295,Christina VanderZanden,5,2830.63,255,1,2,4,124,"At risk (valuable, gone quiet)"
+CV-12805,Cynthia Voltz,9,2370.31,6,5,5,3,553,Regular
+CW-11905,Carl Weiss,6,1136.59,23,5,3,2,532,Regular
+CY-12745,Craig Yedwab,8,2900.03,61,3,4,4,344,Loyal / High value
+Co-12640,Corey-Lock,5,1300.08,550,1,2,2,122,Lapsed
+DA-13450,Dianna Arnett,4,156.76,353,1,1,1,111,Lapsed
+DB-12910,Daniel Byrd,8,2171.6,22,5,4,3,543,Regular
+DB-12970,Darren Budd,5,2839.23,242,1,2,4,124,"At risk (valuable, gone quiet)"
+DB-13060,Dave Brooks,7,4531.65,17,5,3,5,535,Regular
+DB-13120,David Bremer,7,2973.09,49,4,3,4,434,Regular
+DB-13210,Dean Braden,10,2332.58,10,5,5,3,553,Regular
+DB-13270,Deborah Brumfield,8,4655.9,54,3,4,5,345,Loyal / High value
+DB-13360,Dennis Bolton,5,1081.47,265,1,2,2,122,Lapsed
+DB-13405,Denny Blanton,4,1711.69,188,2,1,2,212,Lapsed
+DB-13555,Dorothy Badders,7,3908.8,108,2,3,4,234,"At risk (valuable, gone quiet)"
+DB-13615,Doug Bickford,7,1989.05,34,4,3,3,433,Regular
+DB-13660,Duane Benoit,7,1155.2,13,5,3,2,532,Regular
+DC-12850,Dan Campbell,9,3336.17,38,4,5,4,454,Champions
+DC-13285,Debra Catini,5,1174.62,24,5,2,2,522,"Recent, low frequency"
+DD-13570,Dorothy Dickinson,6,269.54,42,4,3,1,431,Regular
+DE-13255,Deanra Eno,5,2550.87,720,1,2,3,123,Lapsed
+DF-13135,David Flashing,3,2390.53,701,1,1,3,113,Lapsed
+DG-13300,Deirdre Greer,5,3195.82,33,4,2,4,424,"Recent, low frequency"
+DH-13075,Dave Hallsten,6,4932.87,278,1,3,5,135,"At risk (valuable, gone quiet)"
+DH-13675,Duane Huffman,4,1043.1,777,1,1,2,112,Lapsed
+DJ-13420,Denny Joy,4,2012.52,638,1,1,3,113,Lapsed
+DJ-13510,Don Jones,8,2501.69,49,4,4,3,443,Regular
+DJ-13630,Doug Jacobs,3,3356.4,13,5,1,4,514,"Recent, low frequency"
+DK-12835,Damala Kotsonis,12,3256.48,22,5,5,4,554,Champions
+DK-12895,Dana Kaydos,5,4282.18,46,4,2,4,424,"Recent, low frequency"
+DK-12985,Darren Koutras,5,1687.04,8,5,2,2,522,"Recent, low frequency"
+DK-13090,Dave Kipp,7,2650.56,43,4,3,3,433,Regular
+DK-13150,David Kendrick,2,797.83,11,5,1,1,511,"Recent, low frequency"
+DK-13225,Dean Katz,9,4802.39,11,5,5,5,555,Champions
+DK-13375,Dennis Kane,8,3318.49,20,5,4,4,544,Champions
+DL-12865,Dan Lawera,8,1503.11,101,3,4,2,342,Regular
+DL-12925,Daniel Lacy,6,3272.2,58,3,3,4,334,Regular
+DL-13315,Delfina Latchford,8,1458.26,23,5,4,2,542,Regular
+DL-13330,Denise Leinenbach,4,585.02,58,3,1,1,311,Regular
+DL-13495,Dionis Lloyd,8,3539.32,77,3,4,4,344,Loyal / High value
+DM-12955,Dario Medina,7,1322.03,115,2,3,2,232,Lapsed
+DM-13015,Darrin Martin,7,6345.1,58,3,3,5,335,Regular
+DM-13345,Denise Monton,8,4074.47,23,5,4,4,544,Champions
+DM-13525,Don Miller,3,1376.79,482,1,1,2,112,Lapsed
+DN-13690,Duane Noonan,7,2139.79,218,2,3,3,233,Lapsed
+DO-13435,Denny Ordway,9,1300.03,134,2,5,2,252,"At risk (valuable, gone quiet)"
+DO-13645,Doug O'Connell,7,1267.32,27,5,3,2,532,Regular
+DP-13000,Darren Powers,9,1050.64,127,2,5,2,252,"At risk (valuable, gone quiet)"
+DP-13105,Dave Poirier,8,2215.0,7,5,4,3,543,Regular
+DP-13165,David Philippe,2,1058.62,813,1,1,2,112,Lapsed
+DP-13390,Dennis Pardue,9,5480.72,359,1,5,5,155,Loyal / High value
+DR-12880,Dan Reichenbach,9,6528.03,4,5,5,5,555,Champions
+DR-12940,Daniel Raglin,8,8350.87,51,4,4,5,445,Champions
+DS-13030,Darrin Sayre,4,1762.21,94,3,1,3,313,Regular
+DS-13180,David Smith,9,2881.81,24,5,5,4,554,Champions
+DV-13045,Darrin Van Huff,5,1119.48,20,5,2,2,522,"Recent, low frequency"
+DV-13465,Dianna Vittorini,6,3341.59,30,4,3,4,434,Regular
+DW-13195,David Wiener,6,1080.75,70,3,3,2,332,Regular
+DW-13480,Dianna Wilson,5,5271.63,218,2,2,5,225,"At risk (valuable, gone quiet)"
+DW-13540,Don Weiss,5,344.08,99,3,2,1,321,Regular
+DW-13585,Dorothy Wardle,7,1204.85,243,1,3,2,132,Lapsed
+Dl-13600,Dorris liebe,5,755.6,120,2,2,1,221,Lapsed
+Dp-13240,Dean percer,11,7198.76,85,3,5,5,355,Loyal / High value
+EA-14035,Erin Ashbrook,13,2846.7,153,2,5,4,254,Loyal / High value
+EB-13705,Ed Braxton,9,3644.98,49,4,5,4,454,Champions
+EB-13750,Edward Becker,10,3236.31,36,4,5,4,454,Champions
+EB-13840,Ellis Ballard,5,4358.13,91,3,2,5,325,Regular
+EB-13870,Emily Burns,10,2767.22,101,3,5,4,354,Loyal / High value
+EB-13930,Eric Barreto,5,944.6,162,2,2,1,221,Lapsed
+EB-13975,Erica Bern,4,1643.26,1,5,1,2,512,"Recent, low frequency"
+EB-14110,Eugene Barchas,6,3071.13,114,2,3,4,234,"At risk (valuable, gone quiet)"
+EB-14170,Evan Bailliet,6,1186.33,83,3,3,2,332,Regular
+EC-14050,Erin Creighton,5,461.91,54,4,2,1,421,"Recent, low frequency"
+ED-13885,Emily Ducich,8,3484.92,136,2,4,4,244,Loyal / High value
+EG-13900,Emily Grady,5,1832.02,23,5,2,3,523,"Recent, low frequency"
+EH-13765,Edward Hooks,12,10310.88,136,2,5,5,255,Loyal / High value
+EH-13945,Eric Hoffmann,8,684.17,218,2,4,1,241,"At risk (valuable, gone quiet)"
+EH-13990,Erica Hackney,6,825.95,406,1,3,1,131,Lapsed
+EH-14005,Erica Hernandez,7,1219.53,3,5,3,2,532,Regular
+EH-14125,Eugene Hildebrand,10,3082.65,153,2,5,4,254,Loyal / High value
+EH-14185,Evan Henry,6,923.88,106,2,3,1,231,Lapsed
+EJ-13720,Ed Jacobs,4,2162.17,303,1,1,3,113,Lapsed
+EJ-14155,Eva Jacobs,5,2656.69,58,3,2,3,323,Regular
+EK-13795,Eileen Kiefer,4,1303.48,45,4,1,2,412,"Recent, low frequency"
+EL-13735,Ed Ludwig,2,124.28,78,3,1,1,311,Regular
+EM-13810,Eleni McCrary,5,2567.01,133,2,2,3,223,Lapsed
+EM-13825,Elizabeth Moffitt,8,2339.6,56,3,4,3,343,Regular
+EM-13960,Eric Murdock,5,933.7,152,2,2,1,221,Lapsed
+EM-14065,Erin Mull,4,228.99,48,4,1,1,411,"Recent, low frequency"
+EM-14095,Eudokia Martin,4,1041.04,114,2,1,2,212,Lapsed
+EM-14140,Eugene Moren,6,4588.44,49,4,3,5,435,Regular
+EM-14200,Evan Minnotte,3,366.82,159,2,1,1,211,Lapsed
+EN-13780,Edward Nazzal,4,2199.37,288,1,1,3,113,Lapsed
+EP-13915,Emily Phan,17,5478.06,13,5,5,5,555,Champions
+ER-13855,Elpida Rittenbach,3,1245.79,422,1,1,2,112,Lapsed
+ES-14020,Erica Smith,5,3510.46,41,4,2,4,424,"Recent, low frequency"
+ES-14080,Erin Smith,9,4657.92,29,4,5,5,455,Champions
+FA-14230,Frank Atkinson,7,2984.05,98,3,3,4,334,Regular
+FC-14245,Frank Carlisle,7,3418.74,71,3,3,4,334,Regular
+FC-14335,Fred Chung,7,3889.37,185,2,3,4,234,"At risk (valuable, gone quiet)"
+FG-14260,Frank Gastineau,7,1383.14,35,4,3,2,432,Regular
+FH-14275,Frank Hawley,10,4256.27,38,4,5,4,454,Champions
+FH-14350,Fred Harton,4,2271.28,213,2,1,3,213,Lapsed
+FH-14365,Fred Hopkins,8,6987.2,6,5,4,5,545,Champions
+FM-14215,Filia McAdams,10,2456.64,8,5,5,3,553,Regular
+FM-14290,Frank Merwin,9,3736.2,37,4,5,4,454,Champions
+FM-14380,Fred McMath,9,2523.27,146,2,5,3,253,"At risk (valuable, gone quiet)"
+FO-14305,Frank Olsen,10,2678.44,39,4,5,3,453,Regular
+FP-14320,Frank Preis,8,4046.75,24,5,4,4,544,Champions
+FW-14395,Fred Wasserman,3,79.75,363,1,1,1,111,Lapsed
+GA-14515,George Ashbrook,8,3919.78,150,2,4,4,244,Loyal / High value
+GA-14725,Guy Armstrong,11,1398.38,6,5,5,2,552,Regular
+GB-14530,George Bell,11,1568.44,63,3,5,2,352,Regular
+GB-14575,Giulietta Baptist,5,4716.29,14,5,2,5,525,"Recent, low frequency"
+GD-14590,Giulietta Dortch,4,1888.07,6,5,1,3,513,"Recent, low frequency"
+GG-14650,Greg Guthrie,9,2224.0,44,4,5,3,453,Regular
+GH-14410,Gary Hansen,9,2819.47,76,3,5,4,354,Loyal / High value
+GH-14425,Gary Hwang,4,4172.85,51,4,1,4,414,"Recent, low frequency"
+GH-14485,Gene Hale,2,1361.24,388,1,1,2,112,Lapsed
+GH-14665,Greg Hansen,2,146.94,3,5,1,1,511,"Recent, low frequency"
+GK-14620,Grace Kelly,9,6497.27,113,2,5,5,255,Loyal / High value
+GM-14440,Gary McGarr,7,3582.82,84,3,3,4,334,Regular
+GM-14455,Gary Mitchum,6,3078.62,17,5,3,4,534,Regular
+GM-14500,Gene McClure,10,1255.68,107,2,5,2,252,"At risk (valuable, gone quiet)"
+GM-14680,Greg Matthias,6,3163.63,153,2,3,4,234,"At risk (valuable, gone quiet)"
+GM-14695,Greg Maxwell,3,6049.97,118,2,1,5,215,"At risk (valuable, gone quiet)"
+GP-14740,Guy Phonely,2,236.53,766,1,1,1,111,Lapsed
+GR-14560,Georgia Rosenberg,2,1284.38,1137,1,1,2,112,Lapsed
+GT-14635,Grant Thornton,3,9351.21,57,3,1,5,315,Regular
+GT-14710,Greg Tran,11,11820.12,37,4,5,5,455,Champions
+GT-14755,Guy Thornton,4,226.44,35,4,1,1,411,"Recent, low frequency"
+GW-14605,Giulietta Weimer,7,2189.02,29,4,3,3,433,Regular
+GZ-14470,Gary Zandusky,9,4355.15,8,5,5,5,555,Champions
+GZ-14545,George Zrebassa,4,2454.62,158,2,1,3,213,Lapsed
+HA-14905,Helen Abelman,7,2163.3,70,3,3,3,333,Regular
+HA-14920,Helen Andreada,8,2584.16,21,5,4,3,543,Regular
+HD-14785,Harold Dahlen,3,251.36,770,1,1,1,111,Lapsed
+HE-14800,Harold Engle,4,883.53,13,5,1,1,511,"Recent, low frequency"
+HF-14995,Herbert Flentye,7,2533.16,22,5,4,3,543,Regular
+HG-14845,Harry Greene,5,785.63,55,3,2,1,321,Regular
+HG-14965,Henry Goldwyn,12,3247.64,24,5,5,4,554,Champions
+HG-15025,Hunter Glantz,7,3690.28,7,5,4,4,544,Champions
+HH-15010,Hilary Holden,2,218.67,73,3,1,1,311,Regular
+HJ-14875,Heather Jas,5,358.1,127,2,2,1,221,Lapsed
+HK-14890,Heather Kirkland,8,4877.78,152,2,4,5,245,Loyal / High value
+HL-15040,Hunter Lopez,6,12873.3,44,4,3,5,435,Regular
+HM-14860,Harry Marie,10,8236.76,3,5,5,5,555,Champions
+HM-14980,Henry MacAllister,4,736.28,248,1,1,1,111,Lapsed
+HP-14815,Harold Pawlan,7,1990.31,31,4,4,3,443,Regular
+HR-14770,Hallie Redmond,5,1299.29,14,5,2,2,522,"Recent, low frequency"
+HR-14830,Harold Ryan,7,5248.79,160,2,4,5,245,Loyal / High value
+HW-14935,Helen Wasserman,8,9300.25,118,2,4,5,245,Loyal / High value
+HZ-14950,Henia Zydlo,5,886.52,36,4,2,1,421,"Recent, low frequency"
+IG-15085,Ivan Gibson,4,744.57,72,3,1,1,311,Regular
+IL-15100,Ivan Liston,7,5040.74,143,2,4,5,245,Loyal / High value
+IM-15055,Ionia McGrath,3,2872.63,410,1,1,4,114,"At risk (valuable, gone quiet)"
+IM-15070,Irene Maddox,7,4930.47,391,1,4,5,145,Loyal / High value
+JA-15970,Joseph Airdo,8,6491.03,93,3,4,5,345,Loyal / High value
+JB-15400,Jennifer Braxton,10,1791.6,8,5,5,3,553,Regular
+JB-15925,Joni Blumstein,3,900.55,738,1,1,1,111,Lapsed
+JB-16000,Joy Bell-,7,644.12,44,4,4,1,441,Regular
+JB-16045,Julia Barnett,5,2518.12,8,5,2,3,523,"Recent, low frequency"
+JC-15340,Jasper Cacioppo,4,71.26,115,2,1,1,211,Lapsed
+JC-15385,Jenna Caffey,1,1058.11,176,2,1,2,212,Lapsed
+JC-15775,John Castell,9,2772.06,159,2,5,4,254,Loyal / High value
+JC-16105,Julie Creighton,5,858.58,58,3,2,1,321,Regular
+JD-15790,John Dryer,5,2152.35,118,2,2,3,223,Lapsed
+JD-15895,Jonathan Doherty,11,7610.86,395,1,5,5,155,Loyal / High value
+JD-16015,Joy Daniels,6,385.43,113,2,3,1,231,Lapsed
+JD-16060,Julia Dunbar,3,695.44,301,1,1,1,111,Lapsed
+JD-16150,Justin Deggeller,8,8828.03,42,4,4,5,445,Champions
+JE-15475,Jeremy Ellison,6,1388.68,194,2,3,2,232,Lapsed
+JE-15610,Jim Epp,7,7754.98,49,4,4,5,445,Champions
+JE-15715,Joe Elijah,10,8697.84,47,4,5,5,455,Champions
+JE-15745,Joel Eaton,13,6760.82,52,4,5,5,455,Champions
+JE-16165,Justin Ellison,3,2697.25,21,5,1,3,513,"Recent, low frequency"
+JF-15190,Jamie Frazer,7,2279.59,66,3,4,3,343,Regular
+JF-15295,Jason Fortune-,5,955.12,226,1,2,1,121,Lapsed
+JF-15355,Jay Fein,6,1911.84,106,2,3,3,233,Lapsed
+JF-15415,Jennifer Ferguson,6,2371.45,3,5,3,3,533,Regular
+JF-15490,Jeremy Farry,11,1082.92,122,2,5,2,252,"At risk (valuable, gone quiet)"
+JF-15565,Jill Fjeld,8,4198.33,55,3,4,4,344,Loyal / High value
+JG-15115,Jack Garza,3,2358.68,759,1,1,3,113,Lapsed
+JG-15160,James Galang,11,6366.39,2,5,5,5,555,Champions
+JG-15310,Jason Gross,6,2240.58,3,5,3,3,533,Regular
+JG-15805,John Grady,6,1507.02,224,2,3,2,232,Lapsed
+JH-15430,Jennifer Halladay,4,309.28,6,5,1,1,511,"Recent, low frequency"
+JH-15820,John Huston,6,528.91,175,2,3,1,231,Lapsed
+JH-15910,Jonathan Howell,7,959.48,42,4,4,1,441,Regular
+JH-15985,Joseph Holt,6,7955.0,30,4,3,5,435,Regular
+JH-16180,Justin Hirsh,4,2256.39,405,1,1,3,113,Lapsed
+JJ-15445,Jennifer Jackson,5,709.18,484,1,2,1,121,Lapsed
+JJ-15760,Joel Jenkins,2,195.0,754,1,1,1,111,Lapsed
+JK-15205,Jamie Kunitz,5,4427.14,62,3,2,5,325,Regular
+JK-15325,Jason Klamczynski,3,383.81,288,1,1,1,111,Lapsed
+JK-15370,Jay Kimmel,8,2709.63,45,4,4,3,443,Regular
+JK-15625,Jim Karlsson,7,3760.03,62,3,4,4,344,Loyal / High value
+JK-15640,Jim Kriz,9,4760.43,181,2,5,5,255,Loyal / High value
+JK-15730,Joe Kamberova,10,4867.2,85,3,5,5,355,Loyal / High value
+JK-16090,Juliana Krohn,3,3747.67,29,4,1,4,414,"Recent, low frequency"
+JK-16120,Julie Kriz,10,2932.48,118,2,5,4,254,Loyal / High value
+JL-15130,Jack Lebron,6,1214.96,9,5,3,2,532,Regular
+JL-15175,James Lanier,5,1571.52,7,5,2,2,522,"Recent, low frequency"
+JL-15235,Janet Lee,5,2203.7,120,2,2,3,223,Lapsed
+JL-15505,Jeremy Lonsdale,6,3173.87,50,4,3,4,434,Regular
+JL-15835,John Lee,11,9799.92,22,5,5,5,555,Champions
+JL-15850,John Lucas,6,2725.26,615,1,3,3,133,Lapsed
+JM-15250,Janet Martin,6,3159.12,38,4,3,4,434,Regular
+JM-15265,Janet Molinari,5,1804.15,38,4,2,3,423,"Recent, low frequency"
+JM-15535,Jessica Myrick,7,1733.44,103,3,4,2,342,Regular
+JM-15580,Jill Matthias,5,303.95,1,5,2,1,521,"Recent, low frequency"
+JM-15655,Jim Mitchum,5,864.95,9,5,2,1,521,"Recent, low frequency"
+JM-15865,John Murray,7,7625.08,110,2,4,5,245,Loyal / High value
+JM-16195,Justin MacKendrick,10,2833.93,58,3,5,4,354,Loyal / High value
+JO-15145,Jack O'Briant,9,3254.95,58,3,5,4,354,Loyal / High value
+JO-15280,Jas O'Carroll,6,1934.27,93,3,3,3,333,Regular
+JO-15550,Jesus Ocampo,5,1090.84,216,2,2,2,222,Lapsed
+JP-15460,Jennifer Patt,7,1669.14,38,4,4,2,442,Regular
+JP-15520,Jeremy Pistek,7,3635.59,9,5,4,4,544,Champions
+JP-16135,Julie Prescott,9,1707.71,103,3,5,2,352,Regular
+JR-15670,Jim Radford,2,1156.66,594,1,1,2,112,Lapsed
+JR-15700,Jocasta Rupert,1,863.88,69,3,1,1,311,Regular
+JR-16210,Justin Ritter,5,2201.69,34,4,2,3,423,"Recent, low frequency"
+JS-15595,Jill Stevenson,4,1417.65,120,2,1,2,212,Lapsed
+JS-15685,Jim Sink,4,1131.06,43,4,1,2,412,"Recent, low frequency"
+JS-15880,John Stevenson,5,3868.02,535,1,2,4,124,"At risk (valuable, gone quiet)"
+JS-15940,Joni Sundaresam,5,469.17,464,1,2,1,121,Lapsed
+JS-16030,Joy Smith,6,2516.49,29,4,3,3,433,Regular
+JW-15220,Jane Waco,6,7721.71,43,4,3,5,435,Regular
+JW-15955,Joni Wasserman,7,1244.09,6,5,4,2,542,Regular
+JW-16075,Julia West,4,1428.73,462,1,1,2,112,Lapsed
+KA-16525,Kelly Andreada,7,1519.51,37,4,4,2,442,Regular
+KB-16240,Karen Bern,7,3152.62,5,5,4,4,544,Champions
+KB-16315,Karl Braun,9,1569.46,297,1,5,2,152,"At risk (valuable, gone quiet)"
+KB-16405,Katrina Bavinger,3,908.82,118,2,1,1,211,Lapsed
+KB-16585,Ken Black,12,2744.74,231,1,5,3,153,"At risk (valuable, gone quiet)"
+KB-16600,Ken Brennan,7,983.92,2,5,4,2,542,Regular
+KC-16255,Karen Carlisle,6,2120.95,408,1,3,3,133,Lapsed
+KC-16540,Kelly Collister,4,3908.26,98,3,1,4,314,Regular
+KC-16675,Kimberly Carter,4,1146.05,58,3,1,2,312,Regular
+KD-16270,Karen Daniels,5,8282.36,485,1,2,5,125,"At risk (valuable, gone quiet)"
+KD-16345,Katherine Ducich,6,1888.96,42,4,3,3,433,Regular
+KD-16495,Keith Dawkins,12,8181.26,113,2,5,5,255,Loyal / High value
+KD-16615,Ken Dana,5,2243.51,290,1,2,3,123,Lapsed
+KE-16420,Katrina Edelman,8,1686.73,27,5,4,2,542,Regular
+KF-16285,Karen Ferguson,7,10604.27,98,3,4,5,345,Loyal / High value
+KH-16330,Katharine Harms,8,3312.86,41,4,4,4,444,Champions
+KH-16360,Katherine Hughes,6,3100.61,2,5,3,4,534,Regular
+KH-16510,Keith Herrera,7,5952.86,23,5,4,5,545,Champions
+KH-16630,Ken Heidel,9,3918.97,59,3,5,4,354,Loyal / High value
+KH-16690,Kristen Hastings,7,5990.8,3,5,4,5,545,Champions
+KL-16555,Kelly Lampkin,8,5016.49,17,5,4,5,545,Champions
+KL-16645,Ken Lonsdale,12,14175.23,48,4,5,5,455,Champions
+KM-16225,Kalyca Meade,6,2260.96,15,5,3,3,533,Regular
+KM-16375,Katherine Murray,8,5620.19,57,3,4,5,345,Loyal / High value
+KM-16660,Khloe Miller,5,453.54,16,5,2,1,521,"Recent, low frequency"
+KM-16720,Kunst Miller,8,4909.47,29,4,4,5,445,Champions
+KN-16390,Katherine Nockton,9,2617.27,20,5,5,3,553,Regular
+KN-16450,Kean Nguyen,5,2171.96,53,4,2,3,423,"Recent, low frequency"
+KN-16705,Kristina Nunn,8,2280.58,99,3,4,3,343,Regular
+KS-16300,Karen Seio,3,88.47,296,1,1,1,111,Lapsed
+KT-16465,Kean Takahito,7,3057.1,392,1,4,4,144,Loyal / High value
+KT-16480,Kean Thornton,10,4642.09,101,3,5,5,355,Loyal / High value
+KW-16435,Katrina Willman,5,4416.52,97,3,2,5,325,Regular
+KW-16570,Kelly Williams,4,449.1,772,1,1,1,111,Lapsed
+LA-16780,Laura Armstrong,11,8673.22,155,2,5,5,255,Loyal / High value
+LB-16735,Larry Blacks,3,50.19,49,4,1,1,411,"Recent, low frequency"
+LB-16795,Laurel Beltran,8,4985.68,153,2,4,5,245,Loyal / High value
+LC-16870,Lena Cacioppo,8,2580.7,28,4,4,3,443,Regular
+LC-16885,Lena Creighton,12,7663.13,17,5,5,5,555,Champions
+LC-16930,Linda Cazamias,8,4492.95,42,4,4,5,445,Champions
+LC-16960,Lindsay Castell,4,3246.63,437,1,1,4,114,"At risk (valuable, gone quiet)"
+LC-17050,Liz Carlisle,5,2095.06,55,3,2,3,323,Regular
+LC-17140,Logan Currie,9,2633.58,14,5,5,3,553,Regular
+LD-16855,Lela Donovan,1,5.3,553,1,1,1,111,Lapsed
+LD-17005,Lisa DeCherney,4,1961.93,415,1,1,3,113,Lapsed
+LE-16810,Laurel Elliston,6,1469.45,22,5,3,2,532,Regular
+LF-17185,Luke Foster,7,3930.51,23,5,4,4,544,Champions
+LH-16750,Larry Hughes,3,287.43,152,2,1,1,211,Lapsed
+LH-16900,Lena Hernandez,9,2295.33,22,5,5,3,553,Regular
+LH-17020,Lisa Hazard,4,318.24,240,1,1,1,111,Lapsed
+LH-17155,Logan Haushalter,9,1739.69,386,1,5,3,153,"At risk (valuable, gone quiet)"
+LL-16840,Lauren Leatherbury,6,2741.2,250,1,3,3,133,Lapsed
+LM-17065,Liz MacKendrick,5,1346.77,392,1,2,2,122,Lapsed
+LO-17170,Lori Olson,5,644.35,3,5,2,1,521,"Recent, low frequency"
+LP-17080,Liz Pelletier,4,756.61,41,4,1,1,411,"Recent, low frequency"
+LP-17095,Liz Preis,7,3653.4,10,5,4,4,544,Champions
+LR-16915,Lena Radford,6,5142.89,27,5,3,5,535,Regular
+LR-17035,Lisa Ryan,5,1879.31,133,2,2,3,223,Lapsed
+LS-16945,Linda Southworth,6,2845.27,179,2,3,4,234,"At risk (valuable, gone quiet)"
+LS-16975,Lindsay Shagiari,9,2988.67,21,5,5,4,554,Champions
+LS-17200,Luke Schmidt,6,1010.26,97,3,3,2,332,Regular
+LS-17230,Lycoris Saunders,3,368.88,778,1,1,1,111,Lapsed
+LS-17245,Lynn Smith,6,1008.14,35,4,3,2,432,Regular
+LT-16765,Larry Tron,3,329.88,27,5,1,1,511,"Recent, low frequency"
+LT-17110,Liz Thompson,8,2936.25,35,4,4,4,444,Champions
+LW-16825,Laurel Workman,5,2238.06,89,3,2,3,323,Regular
+LW-16990,Lindsay Williams,6,3230.31,34,4,3,4,434,Regular
+LW-17125,Liz Willingham,3,1259.04,206,2,1,2,212,Lapsed
+LW-17215,Luke Weiss,7,5420.51,22,5,4,5,545,Champions
+MA-17560,Matt Abelman,11,4299.16,65,3,5,5,355,Loyal / High value
+MA-17995,Michelle Arnett,6,2453.28,187,2,3,3,233,Lapsed
+MB-17305,Maria Bertelson,10,1548.7,49,4,5,2,452,Regular
+MB-18085,Mick Brown,7,1428.23,45,4,4,2,442,Regular
+MC-17275,Marc Crier,8,2725.98,77,3,4,3,343,Regular
+MC-17425,Mark Cousins,5,4432.14,400,1,2,5,125,"At risk (valuable, gone quiet)"
+MC-17575,Matt Collins,8,1303.89,28,4,4,2,442,Regular
+MC-17590,Matt Collister,6,2426.07,52,4,3,3,433,Regular
+MC-17605,Matt Connell,8,2258.19,113,2,4,3,243,"At risk (valuable, gone quiet)"
+MC-17635,Matthew Clasen,4,795.15,190,2,1,1,211,Lapsed
+MC-17845,Michael Chen,7,3805.71,2,5,4,4,544,Champions
+MC-18100,Mick Crebagga,10,2218.98,42,4,5,3,453,Regular
+MC-18130,Mike Caudle,5,1582.0,370,1,2,2,122,Lapsed
+MD-17350,Maribeth Dona,7,3766.38,118,2,4,4,244,Loyal / High value
+MD-17860,Michael Dominguez,5,1204.91,37,4,2,2,422,"Recent, low frequency"
+ME-17320,Maria Etezadi,10,10663.73,43,4,5,5,455,Champions
+ME-17725,Max Engle,8,1908.45,29,4,4,3,443,Regular
+ME-18010,Michelle Ellison,4,1256.94,93,3,2,2,322,Regular
+MF-17665,Maureen Fritzler,5,937.04,422,1,2,1,121,Lapsed
+MF-18250,Monica Federle,5,1758.3,8,5,2,3,523,"Recent, low frequency"
+MG-17650,Matthew Grinstein,7,3785.28,30,4,4,4,444,Champions
+MG-17680,Maureen Gastineau,4,2350.19,93,3,2,3,323,Regular
+MG-17695,Maureen Gnade,3,1342.28,556,1,1,2,112,Lapsed
+MG-17875,Michael Grace,5,1242.83,117,2,2,2,222,Lapsed
+MG-17890,Michael Granlund,9,776.38,100,3,5,1,351,Regular
+MG-18145,Mike Gockenbach,4,3061.54,85,3,2,4,324,Regular
+MG-18205,Mitch Gastineau,1,16.74,265,1,1,1,111,Lapsed
+MH-17290,Marc Harrigan,6,2394.02,120,2,3,3,233,Lapsed
+MH-17440,Mark Haberlin,4,400.02,377,1,2,1,121,Lapsed
+MH-17455,Mark Hamilton,8,2456.18,86,3,4,3,343,Regular
+MH-17620,Matt Hagelstein,4,1252.8,156,2,2,2,222,Lapsed
+MH-17785,Maya Herman,7,2203.78,99,3,4,3,343,Regular
+MH-18025,Michelle Huthwaite,5,2984.95,50,4,2,4,424,"Recent, low frequency"
+MH-18115,Mick Hernandez,9,5503.09,6,5,5,5,555,Champions
+MJ-17740,Max Jones,7,6320.75,23,5,4,5,545,Champions
+MK-17905,Michael Kennedy,8,2302.37,29,4,4,3,443,Regular
+MK-18160,Mike Kennedy,4,1031.6,241,1,2,2,122,Lapsed
+ML-17395,Marina Lichtenstein,9,2722.84,70,3,5,3,353,Regular
+ML-17410,Maris LaWare,6,2921.5,55,3,3,4,334,Regular
+ML-17755,Max Ludwig,7,2071.91,30,4,4,3,443,Regular
+ML-18040,Michelle Lonsdale,3,742.08,80,3,1,1,311,Regular
+ML-18265,Muhammed Lee,2,162.23,101,3,1,1,311,Regular
+MM-17260,Magdelene Morse,4,1314.02,169,2,2,2,222,Lapsed
+MM-17920,Michael Moore,11,3794.08,8,5,5,4,554,Champions
+MM-18055,Michelle Moray,8,2749.88,62,3,4,3,343,Regular
+MM-18280,Muhammed MacIntyre,9,775.41,86,3,5,1,351,Regular
+MN-17935,Michael Nguyen,6,2477.95,35,4,3,3,433,Regular
+MO-17500,Mary O'Rourke,4,922.49,73,3,2,1,321,Regular
+MO-17800,Meg O'Connel,8,1687.03,105,2,4,2,242,"At risk (valuable, gone quiet)"
+MO-17950,Michael Oakman,2,154.29,181,2,1,1,211,Lapsed
+MP-17470,Mark Packer,7,3206.13,720,1,4,4,144,Loyal / High value
+MP-17965,Michael Paige,9,3983.64,73,3,5,4,354,Loyal / High value
+MP-18175,Mike Pelletier,9,5087.92,17,5,5,5,555,Champions
+MR-17545,Mathew Reese,4,639.18,126,2,2,1,221,Lapsed
+MS-17365,Maribeth Schnelling,10,7443.69,274,1,5,5,155,Loyal / High value
+MS-17530,MaryBeth Skach,4,475.66,435,1,2,1,121,Lapsed
+MS-17710,Maurice Satty,6,1613.4,414,1,3,2,132,Lapsed
+MS-17770,Maxwell Schwartz,9,3144.68,122,2,5,4,254,Loyal / High value
+MS-17830,Melanie Seite,4,370.35,453,1,2,1,121,Lapsed
+MS-17980,Michael Stewart,6,855.12,27,5,3,1,531,Regular
+MT-17815,Meg Tillman,6,2890.14,50,4,3,4,434,Regular
+MT-18070,Michelle Tran,4,1319.45,204,2,2,2,222,Lapsed
+MV-17485,Mark Van Huff,9,1560.05,28,4,5,2,452,Regular
+MV-18190,Mike Vittorini,7,1734.57,20,5,4,2,542,Regular
+MW-18220,Mitch Webber,7,5341.9,18,5,4,5,545,Champions
+MW-18235,Mitch Willingham,2,5253.88,45,4,1,5,415,"Recent, low frequency"
+MY-17380,Maribeth Yedwab,7,2254.28,30,4,4,3,443,Regular
+MY-18295,Muhammed Yedwab,11,4152.7,72,3,5,4,354,Loyal / High value
+MZ-17335,Maria Zettner,4,593.61,31,4,2,1,421,"Recent, low frequency"
+MZ-17515,Mary Zewe,6,2564.91,283,1,3,3,133,Lapsed
+NB-18580,Nicole Brennan,2,273.87,1167,1,1,1,111,Lapsed
+NB-18655,Nona Balk,9,1972.6,20,5,5,3,553,Regular
+NC-18340,Nat Carroll,5,2461.4,225,2,2,3,223,Lapsed
+NC-18415,Nathan Cano,6,2218.99,42,4,3,3,433,Regular
+NC-18535,Nick Crebassa,7,8241.74,7,5,4,5,545,Champions
+NC-18625,Noah Childs,5,1821.74,205,2,2,3,223,Lapsed
+ND-18370,Natalie DeCherney,9,4326.14,28,4,5,5,455,Champions
+ND-18460,Neil Ducich,6,2893.46,184,2,3,4,234,"At risk (valuable, gone quiet)"
+NF-18385,Natalie Fritzler,7,8322.83,80,3,4,5,345,Loyal / High value
+NF-18475,Neil Französisch,4,377.16,526,1,2,1,121,Lapsed
+NF-18595,Nicole Fjeld,7,2031.47,115,2,4,3,243,"At risk (valuable, gone quiet)"
+NG-18355,Nat Gilpin,5,1869.58,49,4,2,3,423,"Recent, low frequency"
+NG-18430,Nathan Gelder,5,1395.94,49,4,2,2,422,"Recent, low frequency"
+NH-18610,Nicole Hansen,7,2673.29,190,2,4,3,243,"At risk (valuable, gone quiet)"
+NK-18490,Neil Knudson,7,572.05,71,3,4,1,341,Regular
+NL-18310,Nancy Lomonaco,4,1418.09,59,3,2,2,322,Regular
+NM-18445,Nathan Mautz,7,6459.34,161,2,4,5,245,Loyal / High value
+NM-18520,Neoma Murray,10,2161.98,245,1,5,3,153,"At risk (valuable, gone quiet)"
+NP-18325,Naresj Patel,6,5529.62,26,5,3,5,535,Regular
+NP-18670,Nora Paige,5,3908.4,59,3,2,4,324,Regular
+NP-18685,Nora Pelletier,6,1228.7,407,1,3,2,132,Lapsed
+NP-18700,Nora Preis,7,7903.18,139,2,4,5,245,Loyal / High value
+NR-18550,Nick Radford,5,2367.28,211,2,2,3,223,Lapsed
+NS-18505,Neola Schneider,4,2575.86,7,5,2,3,523,"Recent, low frequency"
+NS-18640,Noel Staavos,13,2964.82,175,2,5,4,254,Loyal / High value
+NW-18400,Natalie Webber,7,7234.01,173,2,4,5,245,Loyal / High value
+NZ-18565,Nick Zandusky,9,2488.31,86,3,5,3,353,Regular
+ON-18715,Odella Nelson,9,1567.52,411,1,5,2,152,"At risk (valuable, gone quiet)"
+OT-18730,Olvera Toch,5,3818.62,66,3,2,4,324,Regular
+PA-19060,Pete Armstrong,6,729.41,104,2,3,1,231,Lapsed
+PB-18805,Patrick Bzostek,3,740.36,26,5,1,1,511,"Recent, low frequency"
+PB-19105,Peter Bühler,4,688.32,58,3,2,1,321,Regular
+PB-19150,Philip Brown,8,1456.95,98,3,4,2,342,Regular
+PB-19210,Phillip Breyer,2,132.74,689,1,1,1,111,Lapsed
+PC-18745,Pamela Coakley,4,1832.06,3,5,2,3,523,"Recent, low frequency"
+PC-19000,Pauline Chand,2,1061.49,883,1,1,2,112,Lapsed
+PF-19120,Peter Fuller,4,9062.86,836,1,2,5,125,"At risk (valuable, gone quiet)"
+PF-19165,Philip Fox,6,2770.0,197,2,3,4,234,"At risk (valuable, gone quiet)"
+PF-19225,Phillip Flathmann,5,2206.13,115,2,2,3,223,Lapsed
+PG-18820,Patrick Gardner,13,3086.91,37,4,5,4,454,Champions
+PG-18895,Paul Gonzalez,9,1987.16,58,3,5,3,353,Regular
+PH-18790,Patricia Hirasaki,1,729.65,71,3,1,1,311,Regular
+PJ-18835,Patrick Jones,8,1220.09,40,4,4,2,442,Regular
+PJ-19015,Pauline Johnson,7,1824.23,135,2,4,3,243,"At risk (valuable, gone quiet)"
+PK-18910,Paul Knutson,2,1441.15,484,1,1,2,112,Lapsed
+PK-19075,Pete Kriz,12,8646.93,10,5,5,5,555,Champions
+PL-18925,Paul Lucas,5,239.48,16,5,2,1,521,"Recent, low frequency"
+PM-18940,Paul MacIntyre,3,1405.4,387,1,1,2,112,Lapsed
+PM-19135,Peter McVee,4,4115.66,52,4,2,4,424,"Recent, low frequency"
+PN-18775,Parhena Norris,8,1467.15,31,4,4,2,442,Regular
+PO-18850,Patrick O'Brill,11,7473.83,5,5,5,5,555,Champions
+PO-18865,Patrick O'Donnell,7,2493.21,1,5,4,3,543,Regular
+PO-19180,Philisse Overcash,9,4893.04,161,2,5,5,255,Loyal / High value
+PO-19195,Phillina Ober,5,1056.86,87,3,2,2,322,Regular
+PP-18955,Paul Prost,10,7252.61,98,3,5,5,355,Loyal / High value
+PR-18880,Patrick Ryan,5,1840.18,37,4,2,3,423,"Recent, low frequency"
+PS-18760,Pamela Stobb,6,2181.48,108,2,3,3,233,Lapsed
+PS-18970,Paul Stevenson,8,1278.64,70,3,4,2,342,Regular
+PS-19045,Penelope Sewall,7,6843.63,237,1,4,5,145,Loyal / High value
+PT-19090,Pete Takahito,4,160.57,72,3,2,1,321,Regular
+PV-18985,Paul Van Hugh,5,2876.05,90,3,2,4,324,Regular
+PW-19030,Pauline Webber,10,3454.92,47,4,5,4,454,Champions
+PW-19240,Pierre Wener,7,3922.42,465,1,4,4,144,Loyal / High value
+QJ-19255,Quincy Jones,9,6108.34,26,5,5,5,555,Champions
+RA-19285,Ralph Arnett,9,2617.91,6,5,5,3,553,Regular
+RA-19885,Ruben Ausman,7,3832.31,44,4,4,4,444,Champions
+RA-19915,Russell Applegate,9,4793.54,13,5,5,5,555,Champions
+RA-19945,Ryan Akin,5,1686.92,62,3,2,2,322,Regular
+RB-19330,Randy Bradley,2,1008.2,69,3,1,2,312,Regular
+RB-19360,Raymond Buch,6,15117.34,97,3,3,5,335,Regular
+RB-19435,Richard Bierner,8,2663.09,20,5,4,3,543,Regular
+RB-19465,Rick Bensley,12,4715.47,10,5,5,5,555,Champions
+RB-19570,Rob Beeghly,5,528.55,26,5,2,1,521,"Recent, low frequency"
+RB-19645,Robert Barroso,5,221.08,649,1,2,1,121,Lapsed
+RB-19705,Roger Barcio,4,2067.45,55,3,2,3,323,Regular
+RB-19795,Ross Baird,8,5633.32,33,4,4,5,445,Champions
+RC-19825,Roy Collins,6,966.41,370,1,3,2,132,Lapsed
+RC-19960,Ryan Crowe,6,885.75,111,2,3,1,231,Lapsed
+RD-19480,Rick Duston,8,4272.93,73,3,4,4,344,Loyal / High value
+RD-19585,Rob Dowd,10,2912.89,181,2,5,4,254,Loyal / High value
+RD-19660,Robert Dilbeck,5,2786.63,115,2,2,4,224,"At risk (valuable, gone quiet)"
+RD-19720,Roger Demir,10,1419.74,22,5,5,2,552,Regular
+RD-19810,Ross DeVincentis,8,1137.62,15,5,4,2,542,Regular
+RD-19900,Ruben Dartt,9,3133.92,115,2,5,4,254,Loyal / High value
+RD-19930,Russell D'Ascenzo,4,970.94,43,4,2,2,422,"Recent, low frequency"
+RE-19405,Ricardo Emerson,1,48.36,1099,1,1,1,111,Lapsed
+RE-19450,Richard Eichhorn,5,876.7,303,1,2,1,121,Lapsed
+RF-19345,Randy Ferguson,8,3309.15,391,1,4,4,144,Loyal / High value
+RF-19735,Roland Fjeld,7,2341.3,90,3,4,3,343,Regular
+RF-19840,Roy Französisch,8,945.22,7,5,4,1,541,Regular
+RH-19495,Rick Hansen,5,3621.38,33,4,2,4,424,"Recent, low frequency"
+RH-19510,Rick Huthwaite,6,6979.18,468,1,3,5,135,"At risk (valuable, gone quiet)"
+RH-19555,Ritsa Hightower,2,740.38,520,1,1,1,111,Lapsed
+RH-19600,Rob Haberlin,3,2085.74,535,1,1,3,113,Lapsed
+RK-19300,Ralph Kennedy,3,1460.19,120,2,1,2,212,Lapsed
+RL-19615,Rob Lucas,8,6234.91,122,2,4,5,245,Loyal / High value
+RM-19375,Raymond Messe,6,1453.47,346,1,3,2,132,Lapsed
+RM-19675,Robert Marley,5,5979.1,7,5,2,5,525,"Recent, low frequency"
+RM-19750,Roland Murray,1,98.35,300,1,1,1,111,Lapsed
+RO-19780,Rose O'Brian,7,3815.48,36,4,4,4,444,Champions
+RP-19270,Rachel Payne,4,954.65,497,1,2,1,121,Lapsed
+RP-19390,Resi Pölking,12,5153.08,34,4,5,5,455,Champions
+RP-19855,Roy Phan,8,2170.72,29,4,4,3,443,Regular
+RR-19315,Ralph Ritter,2,615.93,20,5,1,1,511,"Recent, low frequency"
+RR-19525,Rick Reed,6,3302.26,171,2,3,4,234,"At risk (valuable, gone quiet)"
+RS-19420,Ricardo Sperren,5,3221.29,77,3,2,4,324,Regular
+RS-19765,Roland Schwarz,8,4159.77,37,4,4,4,444,Champions
+RS-19870,Roy Skaria,2,22.33,20,5,1,1,511,"Recent, low frequency"
+RW-19540,Rick Wilson,7,7397.4,121,2,4,5,245,Loyal / High value
+RW-19630,Rob Williams,9,3279.75,90,3,5,4,354,Loyal / High value
+RW-19690,Robert Waldorf,5,3495.65,80,3,2,4,324,Regular
+SA-20830,Sue Ann Reed,10,4767.34,64,3,5,5,355,Loyal / High value
+SB-20170,Sarah Bern,3,1348.02,202,2,1,2,212,Lapsed
+SB-20185,Sarah Brown,6,6411.0,189,2,3,5,235,"At risk (valuable, gone quiet)"
+SB-20290,Sean Braxton,7,8057.89,48,4,4,5,445,Champions
+SC-20020,Sam Craven,5,3362.96,782,1,2,4,124,"At risk (valuable, gone quiet)"
+SC-20050,Sample Company A,9,4624.57,41,4,5,5,455,Champions
+SC-20095,Sanjit Chand,9,14142.33,350,1,5,5,155,Loyal / High value
+SC-20230,Scot Coram,4,4371.96,150,2,2,5,225,"At risk (valuable, gone quiet)"
+SC-20260,Scott Cohen,8,3729.79,188,2,4,4,244,Loyal / High value
+SC-20305,Sean Christensen,7,3979.06,30,4,4,4,444,Champions
+SC-20380,Shahid Collister,9,5992.54,31,4,5,5,455,Champions
+SC-20440,Shaun Chance,7,1875.0,37,4,4,3,443,Regular
+SC-20575,Sonia Cooley,5,902.73,93,3,2,1,321,Regular
+SC-20680,Steve Carroll,6,1254.64,127,2,3,2,232,Lapsed
+SC-20695,Steve Chapman,10,2576.41,90,3,5,3,353,Regular
+SC-20725,Steven Cartwright,11,5226.21,188,2,5,5,255,Loyal / High value
+SC-20770,Stewart Carmichael,7,4492.66,42,4,4,5,445,Champions
+SC-20800,Stuart Calhoun,4,279.26,31,4,2,1,421,"Recent, low frequency"
+SC-20845,Sung Chung,2,280.63,132,2,1,1,211,Lapsed
+SD-20485,Shirley Daniels,9,6121.11,201,2,5,5,255,Loyal / High value
+SE-20110,Sanjit Engle,11,12209.44,10,5,5,5,555,Champions
+SF-20065,Sandra Flanagan,7,763.55,60,3,4,1,341,Regular
+SF-20200,Sarah Foster,9,3422.79,60,3,5,4,354,Loyal / High value
+SF-20965,Sylvia Foulston,9,3336.54,49,4,5,4,454,Champions
+SG-20080,Sandra Glassco,3,3406.58,9,5,1,4,514,"Recent, low frequency"
+SG-20470,Sheri Gordon,8,1884.8,184,2,4,3,243,"At risk (valuable, gone quiet)"
+SG-20605,Speros Goranitis,6,3124.83,109,2,3,4,234,"At risk (valuable, gone quiet)"
+SG-20890,Susan Gilcrest,3,47.95,227,1,1,1,111,Lapsed
+SH-19975,Sally Hughsby,13,3406.84,30,4,5,4,454,Champions
+SH-20395,Shahid Hopkins,10,2180.72,24,5,5,3,553,Regular
+SH-20635,Stefanie Holloman,2,2096.39,766,1,1,3,113,Lapsed
+SJ-20125,Sanjit Jacobs,12,3949.66,96,3,5,4,354,Loyal / High value
+SJ-20215,Sarah Jordon,6,1341.04,30,4,3,2,432,Regular
+SJ-20500,Shirley Jackson,5,1318.78,254,1,2,2,122,Lapsed
+SK-19990,Sally Knutson,3,883.41,9,5,1,1,511,"Recent, low frequency"
+SL-20155,Sara Luxemburg,7,3053.01,71,3,4,4,344,Loyal / High value
+SM-20005,Sally Matthias,4,244.49,422,1,2,1,121,Lapsed
+SM-20320,Sean Miller,5,25043.05,80,3,2,5,325,Regular
+SM-20905,Susan MacKendrick,1,1043.04,607,1,1,2,112,Lapsed
+SM-20950,Suzanne McNair,12,5563.39,26,5,5,5,555,Champions
+SN-20560,Skye Norling,6,1860.42,112,2,3,3,233,Lapsed
+SN-20710,Steve Nguyen,7,3127.96,80,3,4,4,344,Loyal / High value
+SO-20335,Sean O'Donnell,6,2602.58,30,4,3,3,433,Regular
+SP-20545,Sibella Parks,6,1306.09,328,1,3,2,132,Lapsed
+SP-20620,Stefania Perrino,9,5440.32,48,4,5,5,455,Champions
+SP-20650,Stephanie Phelps,9,1872.44,387,1,5,3,153,"At risk (valuable, gone quiet)"
+SP-20860,Sung Pak,10,4282.94,80,3,5,5,355,Loyal / High value
+SP-20920,Susan Pistek,6,3990.69,71,3,3,4,334,Regular
+SR-20425,Sharelle Roach,5,3233.48,9,5,2,4,524,"Recent, low frequency"
+SR-20740,Steven Roelle,8,4345.89,197,2,4,5,245,Loyal / High value
+SS-20140,Saphhira Shifley,8,1324.03,16,5,4,2,542,Regular
+SS-20410,Shahid Shariari,6,3056.81,111,2,3,4,234,"At risk (valuable, gone quiet)"
+SS-20515,Shirley Schmidt,3,613.4,492,1,1,1,111,Lapsed
+SS-20590,Sonia Sunley,6,418.49,433,1,3,1,131,Lapsed
+SS-20875,Sung Shariari,5,964.64,121,2,2,2,222,Lapsed
+ST-20530,Shui Tom,7,433.34,126,2,4,1,241,"At risk (valuable, gone quiet)"
+SU-20665,Stephanie Ulpright,7,2595.36,21,5,4,3,543,Regular
+SV-20365,Seth Vernon,10,11470.95,102,3,5,5,355,Loyal / High value
+SV-20785,Stewart Visinsky,9,4105.3,321,1,5,4,154,Loyal / High value
+SV-20815,Stuart Van,4,1271.09,77,3,2,2,322,Regular
+SV-20935,Susan Vittorini,8,1903.49,3,5,4,3,543,Regular
+SW-20245,Scot Wooten,7,1085.08,82,3,4,2,342,Regular
+SW-20275,Scott Williamson,6,1966.65,31,4,3,3,433,Regular
+SW-20350,Sean Wendt,3,1019.04,163,2,1,2,212,Lapsed
+SW-20455,Shaun Weien,7,2921.54,163,2,4,4,244,Loyal / High value
+SW-20755,Steven Ward,2,758.7,535,1,1,1,111,Lapsed
+SZ-20035,Sam Zeldin,11,3625.33,36,4,5,4,454,Champions
+TA-21385,Tom Ashbrook,4,14595.62,70,3,2,5,325,Regular
+TB-21055,Ted Butterfield,5,1467.88,120,2,2,2,222,Lapsed
+TB-21175,Thomas Boland,4,3589.3,59,3,2,4,324,Regular
+TB-21190,Thomas Brumley,4,816.17,50,4,2,1,421,"Recent, low frequency"
+TB-21250,Tim Brockman,7,1602.38,350,1,4,2,142,"At risk (valuable, gone quiet)"
+TB-21280,Toby Braunhardt,6,2198.45,584,1,3,3,133,Lapsed
+TB-21355,Todd Boyes,5,834.33,147,2,2,1,221,Lapsed
+TB-21400,Tom Boeckenhauer,7,9133.99,203,2,4,5,245,Loyal / High value
+TB-21520,Tracy Blumstein,9,4737.49,108,2,5,5,255,Loyal / High value
+TB-21595,Troy Blackwell,5,1387.56,286,1,2,2,122,Lapsed
+TB-21625,Trudy Brown,9,2797.67,31,4,5,4,454,Champions
+TC-20980,Tamara Chand,5,19052.22,400,1,2,5,125,"At risk (valuable, gone quiet)"
+TC-21145,Theresa Coyne,1,1038.26,107,2,1,2,212,Lapsed
+TC-21295,Toby Carlisle,8,4266.81,28,4,4,4,444,Champions
+TC-21475,Tony Chapman,9,1244.98,154,2,5,2,252,"At risk (valuable, gone quiet)"
+TC-21535,Tracy Collins,7,742.56,5,5,4,1,541,Regular
+TD-20995,Tamara Dahlen,9,1434.55,38,4,5,2,452,Regular
+TG-21310,Toby Gnade,5,3058.37,338,1,3,4,134,"At risk (valuable, gone quiet)"
+TG-21640,Trudy Glocke,4,2074.66,115,2,2,3,223,Lapsed
+TH-21100,Thea Hendricks,5,2422.82,345,1,3,3,133,Lapsed
+TH-21115,Thea Hudgings,4,2942.77,59,3,2,4,324,Regular
+TH-21235,Tiffany House,8,1022.2,118,2,4,2,242,"At risk (valuable, gone quiet)"
+TH-21550,Tracy Hopkins,7,4234.1,73,3,4,4,344,Loyal / High value
+TM-21010,Tamara Manning,8,2955.23,104,3,4,4,344,Loyal / High value
+TM-21490,Tony Molinari,3,1094.68,131,2,1,2,212,Lapsed
+TN-21040,Tanja Norvell,7,3130.22,91,3,4,4,344,Loyal / High value
+TP-21130,Theone Pippenger,9,4454.06,9,5,5,5,555,Champions
+TP-21415,Tom Prescott,5,5329.0,105,2,3,5,235,"At risk (valuable, gone quiet)"
+TP-21565,Tracy Poddar,4,1936.64,351,1,2,3,123,Lapsed
+TR-21325,Toby Ritter,5,675.94,194,2,3,1,231,Lapsed
+TS-21085,Thais Sissman,2,4.83,358,1,1,1,111,Lapsed
+TS-21160,Theresa Swint,6,2163.62,505,1,3,3,133,Lapsed
+TS-21205,Thomas Seio,7,5371.09,199,2,4,5,245,Loyal / High value
+TS-21340,Toby Swindell,5,974.78,227,1,3,2,132,Lapsed
+TS-21370,Todd Sumrall,6,11891.75,37,4,3,5,435,Regular
+TS-21430,Tom Stivers,5,2054.14,173,2,3,3,233,Lapsed
+TS-21505,Tony Sayre,6,2243.27,12,5,3,3,533,Regular
+TS-21610,Troy Staebel,7,2820.42,56,3,4,4,344,Loyal / High value
+TS-21655,Trudy Schmidt,5,3368.09,239,1,3,4,134,"At risk (valuable, gone quiet)"
+TT-21070,Ted Trevino,7,4915.6,32,4,4,5,445,Champions
+TT-21220,Thomas Thornton,8,1427.04,184,2,4,2,242,"At risk (valuable, gone quiet)"
+TT-21265,Tim Taslimi,3,439.5,407,1,1,1,111,Lapsed
+TT-21460,Tonja Turnell,7,5364.81,13,5,4,5,545,Champions
+TW-21025,Tamara Willingham,7,5278.83,65,3,4,5,345,Loyal / High value
+TZ-21580,Tracy Zic,4,1707.29,36,4,2,2,422,"Recent, low frequency"
+VB-21745,Victoria Brennan,6,2005.6,55,3,3,3,333,Regular
+VD-21670,Valerie Dominguez,6,6442.25,582,1,3,5,135,"At risk (valuable, gone quiet)"
+VF-21715,Vicky Freymann,5,847.94,14,5,3,1,531,Regular
+VG-21790,Vivek Gonzalez,6,846.01,155,2,3,1,231,Lapsed
+VG-21805,Vivek Grady,5,427.37,287,1,3,1,131,Lapsed
+VM-21685,Valerie Mitchum,7,2454.87,55,3,4,3,343,Regular
+VM-21835,Vivian Mathis,5,380.69,118,2,3,1,231,Lapsed
+VP-21730,Victor Preis,3,993.9,31,4,1,2,412,"Recent, low frequency"
+VP-21760,Victoria Pisteka,7,3360.53,76,3,4,4,344,Loyal / High value
+VS-21820,Vivek Sundaresam,4,1055.98,222,2,2,2,222,Lapsed
+VT-21700,Valerie Takahito,2,1736.6,1001,1,1,2,112,Lapsed
+VW-21775,Victoria Wilson,10,6134.04,29,4,5,5,455,Champions
+WB-21850,William Brown,11,6160.1,21,5,5,5,555,Champions
+XP-21865,Xylona Preis,11,2374.66,44,4,5,3,453,Regular
+YC-21895,Yoseph Carroll,5,5454.35,5,5,3,5,535,Regular
+YS-21880,Yana Sorensen,8,6720.44,10,5,4,5,545,Champions
+ZC-21910,Zuschuss Carroll,13,8025.71,55,3,5,5,355,Loyal / High value
+ZD-21925,Zuschuss Donatelli,5,1493.94,203,2,3,2,232,Lapsed
